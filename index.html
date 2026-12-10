@@ -66,7 +66,7 @@
             min-width: 220px;
             border-radius: 8px;
             overflow: hidden;
-            box-shadow: 0 4px 12px rgba(0,0,0,.35);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.35);
         }
 
         .dropdown-content a {
@@ -108,4 +108,106 @@
             padding: 12px 24px;
             border-radius: 8px;
             font-weight: bold;
-  
+            transition: 0.3s;
+        }
+
+        .cta:hover {
+            opacity: 0.9;
+        }
+
+        footer {
+            border-top: 1px solid #2a3140;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        footer a {
+            color: #60a5fa;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 0.75rem;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Madison Maynerich</div>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+
+            <li class="dropdown">
+                <a href="#">Projects ▾</a>
+
+                <div class="dropdown-content">
+                    <a href="Mapping_the_Wild_Portfolio.html">
+                        Mapping the Wild
+                    </a>
+                </div>
+            </li>
+
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="about">
+
+        <h1>Madison Maynerich</h1>
+
+        <p>
+            I am an undergraduate student at Brigham Young University with an
+            interest in data science, analytics, and communicating insights
+            through data. Through coursework and hands-on projects, I have
+            developed foundational skills in data visualization, statistical
+            analysis, and exploratory data science. I enjoy transforming data
+            into clear and engaging visual stories that help answer meaningful
+            questions and support informed decision-making.
+        </p>
+
+        <a class="cta" href="Mapping_the_Wild_Portfolio.html">
+            View My Project
+        </a>
+
+    </section>
+
+    <footer>
+        <p>Connect With Me</p>
+        <br>
+
+        <a href="https://www.linkedin.com/Madison-Maynerich" target="_blank">
+            LinkedIn
+        </a>
+
+        <a href="https://github.com/" target="_blank">
+            GitHub
+        </a>
+
+    </footer>
+
+</body>
+</html>
